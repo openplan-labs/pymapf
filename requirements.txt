@@ -16,4 +16,4 @@ scipy==1.18.1; python_version >= "3.12"
 matplotlib==3.10.9; python_version < "3.11"
 matplotlib==3.11.2; python_version >= "3.11"
 coloredlogs==15.0.1
-termcolor==3.3.0
+termcolor==3.4.0
