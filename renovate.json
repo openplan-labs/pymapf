@@ -34,6 +34,12 @@
       "matchPackageNames": ["matplotlib"],
       "matchCurrentValue": "/^==3\\.10\\./",
       "allowedVersions": "<3.11"
+    },
+    {
+      "matchManagers": ["pip_requirements"],
+      "matchPackageNames": ["termcolor"],
+      "matchCurrentValue": "/^==3\\.3\\./",
+      "allowedVersions": "<3.4"
     }
   ]
 }
